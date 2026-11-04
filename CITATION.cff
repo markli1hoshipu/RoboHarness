@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: If you use or discuss this research, please cite the paper below. This repository hosts the project website and demonstration media.
+title: 'RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning'
+authors:
+- family-names: Huang
+  given-names: Jinbang
+- family-names: Li
+  given-names: Zhiyuan
+- family-names: Hu
+  given-names: Yuanzhao
+- family-names: Qi
+  given-names: Ran
+- family-names: Xiao
+  given-names: Yixin
+- family-names: Coates
+  given-names: Mark
+- family-names: Cao
+  given-names: Tongtong
+- family-names: Zhang
+  given-names: Zhanguang
+- family-names: Zhang
+  given-names: Yingxue
+url: https://www.robo-harness.com/
+repository-code: https://github.com/markli1hoshipu/RoboHarness
+preferred-citation:
+  type: unpublished
+  title: 'RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning'
+  authors:
+  - family-names: Huang
+    given-names: Jinbang
+  - family-names: Li
+    given-names: Zhiyuan
+  - family-names: Hu
+    given-names: Yuanzhao
+  - family-names: Qi
+    given-names: Ran
+  - family-names: Xiao
+    given-names: Yixin
+  - family-names: Coates
+    given-names: Mark
+  - family-names: Cao
+    given-names: Tongtong
+  - family-names: Zhang
+    given-names: Zhanguang
+  - family-names: Zhang
+    given-names: Yingxue
+  year: 2026
+  date-released: '2026-09-29'
+  version: '3'
+  doi: 10.48550/arXiv.2607.18060
+  url: https://arxiv.org/abs/2607.18060v3
+  identifiers:
+  - type: other
+    value: arXiv:2607.18060v3
